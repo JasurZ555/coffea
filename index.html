@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffea — Coffee Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+  <body>
+    <nav class="navbar">
+
+      <a href="#" class="logo">coffea</a>
+
+      <ul class="nav-links">
+        <li><a href="#">HOME</a></li>
+        <li><a href="#">COFFEE</a></li>
+        <li><a href="#">BAKERY</a></li>
+        <li><a href="#">SHOP</a></li>
+        <li><a href="#">ABOUT</a></li>
+        <li><a href="#">LOGIN</a></li>
+      </ul>
+
+      <div class="nav-actions">
+
+        <button class="search-btn" aria-label="Search">
+          <span></span>
+        </button>
+
+        <button class="cart-btn" aria-label="Shopping cart">
+          <span class="cart-icon">🛒</span>
+          <span class="cart-count">0</span>
+        </button>
+
+      </div>
+
+    </nav>
+
+    <header class="hero">
+
+      
+      <div class="hero-content">
+          <div class="hero-text">
+              <h1>We serve the richest<br>coffee in the city!</h1>
+
+              <a href="#" class="order-btn">Order Now</a>
+          </div>
+
+
+      </div>
+
+    </header>
+
+      
+    <section class="coffee-section">
+
+      <div class="section-heading">
+        <h2>Our Popular Coffee</h2>
+        <p>Discover our most loved coffee selections.</p>
+      </div>
+
+      <div class="coffee-grid">
+
+      </div>
+
+    </section>
+
+    <!-- THE CART -->
+    <div class="cart-drawer">
+
+      <div class="cart-header">
+          <h2>Your Cart</h2>
+
+          <button class="cart-close">×</button>
+      </div>
+
+      <p class="cart-message" role="status" aria-live="polite"></p>
+
+      <div class="cart-items">
+      </div>
+
+      <div class="cart-footer">
+          <div class="cart-total">
+              <span>Total</span>
+              <span class="total-price">$0.00</span>
+          </div>
+
+          <button class="checkout-btn">
+              Checkout
+          </button>
+      </div>
+
+    </div>
+
+    <div class="receipt-modal">
+      <div class="receipt-content">
+        <h3>Order Receipt</h3>
+        <div class="receipt-items">
+
+        </div>
+        <span class="receipt-total"></span>
+        <button class="receipt-close" type="button">x</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+
+  </body>
+</html>
